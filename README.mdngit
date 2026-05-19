@@ -1,0 +1,1 @@
+# Parkplatz initngit add README.mdngit commit -m first commitngit branch -M mainngit remote add origin https://github.com/ozeddis/Parkplatz.gitngit push -u origin main

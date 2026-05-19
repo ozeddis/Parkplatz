@@ -1,0 +1,35 @@
+{
+	"name": "parkplatz",
+	"version": "1.0.0",
+	"description": "Projects play a key role in our journey to becoming a full-stack web developer.",
+	"main": "server.js",
+	"dependencies": {
+		"axios": "^1.16.1",
+		"bcrypt": "^5.0.1",
+		"connect-session-sequelize": "^7.1.1",
+		"dotenv": "^10.0.0",
+		"express": "^4.17.1",
+		"express-handlebars": "^5.3.3",
+		"express-session": "^1.17.2",
+		"mysql2": "^3.22.3",
+		"nodemon": "^2.0.12",
+		"sequelize": "^6.6.5"
+	},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "node server.js",
+		"seed": "node seeds/index.js",
+		"watch": "nodemon server.js"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ozeddis/parkplatz.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/ozeddis/parkplatz/issues"
+	},
+	"homepage": "https://github.com/ozeddis/parkplatz#readme"
+}
